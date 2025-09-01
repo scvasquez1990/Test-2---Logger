@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36414.22 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModularisTest", "..\Technical Test 2 - Logger\Code - Logger\ModularisTest\ModularisTest.csproj", "{F5FFE68A-FE5C-44A4-BE85-2548CB13972E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModularisTest", "ModularisTest\ModularisTest.csproj", "{F5FFE68A-FE5C-44A4-BE85-2548CB13972E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModulariesConsoleAppTestTwo", "..\Technical Test 2 - Logger\Code - Logger\ModulariesConsoleAppTestTwo\ModulariesConsoleAppTestTwo.csproj", "{34E9C198-8029-EB2E-3562-100551EEF680}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModulariesConsoleAppTestTwo", "ModulariesConsoleAppTestTwo\ModulariesConsoleAppTestTwo.csproj", "{44AB7534-CFE6-F757-70D3-A3A15FBE71DE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModularisTest.Test", "..\Technical Test 2 - Logger\Code - Logger\ModularisTest.Test\ModularisTest.Test.csproj", "{1E7459AF-A519-46E4-C8EB-EAA96E4775FC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModularisTest.Test", "ModularisTest.Test\ModularisTest.Test.csproj", "{88F3D25C-8AA1-9AE7-4E8F-4170772BC17E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -19,14 +19,14 @@ Global
 		{F5FFE68A-FE5C-44A4-BE85-2548CB13972E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F5FFE68A-FE5C-44A4-BE85-2548CB13972E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F5FFE68A-FE5C-44A4-BE85-2548CB13972E}.Release|Any CPU.Build.0 = Release|Any CPU
-		{34E9C198-8029-EB2E-3562-100551EEF680}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{34E9C198-8029-EB2E-3562-100551EEF680}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{34E9C198-8029-EB2E-3562-100551EEF680}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{34E9C198-8029-EB2E-3562-100551EEF680}.Release|Any CPU.Build.0 = Release|Any CPU
-		{1E7459AF-A519-46E4-C8EB-EAA96E4775FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1E7459AF-A519-46E4-C8EB-EAA96E4775FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{1E7459AF-A519-46E4-C8EB-EAA96E4775FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{1E7459AF-A519-46E4-C8EB-EAA96E4775FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44AB7534-CFE6-F757-70D3-A3A15FBE71DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44AB7534-CFE6-F757-70D3-A3A15FBE71DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44AB7534-CFE6-F757-70D3-A3A15FBE71DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44AB7534-CFE6-F757-70D3-A3A15FBE71DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88F3D25C-8AA1-9AE7-4E8F-4170772BC17E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88F3D25C-8AA1-9AE7-4E8F-4170772BC17E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88F3D25C-8AA1-9AE7-4E8F-4170772BC17E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88F3D25C-8AA1-9AE7-4E8F-4170772BC17E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
