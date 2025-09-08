@@ -12,14 +12,6 @@ namespace ModularisTest
     {
         private readonly IDirectoryProvider _directoryProvider;
 
-        private static readonly Dictionary<LogType, string> LabelMap =
-           new Dictionary<LogType, string>
-           {
-               [LogType.ErrorType] = "Error",
-               [LogType.WarningType] = "Warning",
-               [LogType.MessageType] = "Message"
-           };
-
         public FileLogger(IDirectoryProvider directoryProvider)
         {
             _directoryProvider = directoryProvider;
@@ -43,7 +35,10 @@ namespace ModularisTest
 
             Directory.CreateDirectory(logFolder);
 
-            var line = $"{now:yyyy-MM-dd HH:mm:ss} {LabelMap[logType]} {message}";
+            if (!LogMetadataProvider.Metadata.TryGetValue(logType, out var metadata))
+                return;
+
+            var line = $"{now:yyyy-MM-dd HH:mm:ss} {metadata.Label} {message}";
 
             using (var fs = new FileStream(logFullFilePath, FileMode.Append, FileAccess.Write, FileShare.Read))
             using (var sw = new StreamWriter(fs, new UTF8Encoding(false)))

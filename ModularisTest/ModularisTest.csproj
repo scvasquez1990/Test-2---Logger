@@ -42,6 +42,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="LogLevelMetadata.cs" />
+    <Compile Include="LogMetadataProvider.cs" />
     <Compile Include="Strategies\ConsoleLogger.cs" />
     <Compile Include="DirectoryProvider.cs" />
     <Compile Include="Exceptions\JobLoggerNotInitializedException.cs" />

@@ -6,13 +6,6 @@ namespace ModularisTest.Strategies
 {
     public class ConsoleLogger : ILogMessageStrategy
     {
-        private static readonly Dictionary<LogType, string> LabelMap =
-           new Dictionary<LogType, string>
-           {
-               [LogType.ErrorType] = "Error",
-               [LogType.WarningType] = "Warning",
-               [LogType.MessageType] = "Message"
-           };
         public void LogMessage(string message, LogType logType)
         {
             if (message == null || message.Length == 0)
@@ -20,27 +13,16 @@ namespace ModularisTest.Strategies
                 return;
             }
 
-            switch (logType)
-            {
-                case LogType.ErrorType:
-                    Console.ForegroundColor = ConsoleColor.Red;
-                    break;
+            if (!LogMetadataProvider.Metadata.TryGetValue(logType, out var metadata))
+                return;
 
-                case LogType.WarningType:
-                    Console.ForegroundColor = ConsoleColor.Yellow;
-                    break;
-
-                case LogType.MessageType:
-                    Console.ForegroundColor = ConsoleColor.White;
-                    break;
-
-                default:
-                    break;
-            }
+            Console.ForegroundColor = metadata.Color;
 
             var now = DateTime.Now;
-            var line = $"{now:yyyy-MM-dd HH:mm:ss} {LabelMap[logType]} {message}";
+            var line = $"{now:yyyy-MM-dd HH:mm:ss} {metadata.Label} {message}";
             Console.WriteLine(line);
+
+            Console.ResetColor();
         }
     }
 }
